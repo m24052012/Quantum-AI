@@ -1,0 +1,29 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Flutter Web",
+			"type": "shell",
+			"command": "flutter run -d chrome",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run Flutter Web (D: cache)",
+			"type": "shell",
+			"command": "flutter run -d chrome",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run Flutter Web (final test)",
+			"type": "shell",
+			"command": "flutter run -d chrome",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

@@ -1,0 +1,15 @@
+{
+  "cSpell.customDictionaries": {
+    "project-words": {
+      "path": "../cspell.json",
+      "addWords": true
+    }
+  },
+  "cSpell.words": [
+    "Maryam",
+    "Maria",
+    "Faria",
+    "Hadia",
+    "Haque"
+  ]
+}
